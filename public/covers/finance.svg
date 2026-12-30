@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#14532d"/><stop offset="100%" stop-color="#15803d"/></linearGradient></defs>
+  <rect width="320" height="440" fill="url(#g)"/>
+  <rect x="0" y="0" width="18" height="440" fill="#052e16" opacity="0.5"/>
+  <g fill="#bbf7d0" fill-opacity="0.22">
+    <rect x="52" y="315" width="28" height="40" rx="4"/><rect x="96" y="292" width="28" height="63" rx="4"/>
+    <rect x="140" y="274" width="28" height="81" rx="4"/><rect x="184" y="250" width="28" height="105" rx="4"/>
+    <rect x="228" y="232" width="28" height="123" rx="4"/>
+  </g>
+  <rect x="38" y="42" width="114" height="26" rx="13" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="52" y="59" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#dcfce7" letter-spacing="1.2">BUSINESS</text>
+  <text x="38" y="128" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#ffffff">Principles of</text>
+  <text x="38" y="164" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#bbf7d0">Corporate Finance</text>
+  <rect x="38" y="186" width="56" height="4" rx="2" fill="#4ade80"/>
+  <text x="38" y="216" font-family="system-ui,sans-serif" font-size="14" fill="#dcfce7">FIN 310 · Valuation Guide</text>
+  <text x="38" y="392" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#f0fdf4">Richard Brealey</text>
+  <text x="38" y="412" font-family="system-ui,sans-serif" font-size="11" fill="#86efac">CAMPUSSHELF EDITION</text>
+</svg>
